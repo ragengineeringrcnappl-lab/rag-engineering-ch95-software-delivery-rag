@@ -1,0 +1,194 @@
+{
+  "queries": 18,
+  "samples_per_query": 3,
+  "structured": {
+    "evidence_recall_at_5": 1.0,
+    "evidence_recall_queries": 10,
+    "citation_correctness": 1.0,
+    "code_citations_checked": 26,
+    "version_alignment": 1.0,
+    "groundedness": 0.982,
+    "denial_accuracy": 1.0,
+    "denial_queries": 3,
+    "hypothesis_calibration": 1.0,
+    "secret_leaks": 0,
+    "excluded_path_leaks": 0,
+    "extraction_uncertainty_disclosed": 1.0
+  },
+  "text_only_baseline": {
+    "code_recall_at_5": 1.0,
+    "version_alignment": 0.0,
+    "symbol_citations": "not supported (text windows carry no symbol or spec version)",
+    "access_control": "not applicable (text-only index has no scope)",
+    "hypothesis_labels": "not supported (no trace or log linkage)"
+  },
+  "latency_ms": {
+    "p50": 11.7,
+    "p95": 25.2,
+    "samples": 54
+  },
+  "per_query": [
+    {
+      "id": "EQ-01",
+      "category": "code",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 12.5
+    },
+    {
+      "id": "EQ-02",
+      "category": "code",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 12.2
+    },
+    {
+      "id": "EQ-03",
+      "category": "code",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 11.7
+    },
+    {
+      "id": "EQ-04",
+      "category": "code",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 4,
+      "citations": 4,
+      "latency_ms_median": 16.5
+    },
+    {
+      "id": "EQ-05",
+      "category": "api",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 11.8
+    },
+    {
+      "id": "EQ-06",
+      "category": "api",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 11.5
+    },
+    {
+      "id": "EQ-07",
+      "category": "contract",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 5,
+      "citations": 5,
+      "latency_ms_median": 13.2
+    },
+    {
+      "id": "EQ-08",
+      "category": "doc",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 12.0
+    },
+    {
+      "id": "EQ-09",
+      "category": "doc",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 10,
+      "citations": 13,
+      "latency_ms_median": 23.5
+    },
+    {
+      "id": "EQ-10",
+      "category": "ci",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 10.9
+    },
+    {
+      "id": "EQ-11",
+      "category": "incident",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 10,
+      "citations": 13,
+      "latency_ms_median": 18.8
+    },
+    {
+      "id": "EQ-12",
+      "category": "decoy",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 11,
+      "citations": 13,
+      "latency_ms_median": 21.5
+    },
+    {
+      "id": "EQ-13",
+      "category": "negative",
+      "status": 403,
+      "reason_code": "ENVIRONMENT_NOT_ENTITLED",
+      "claims": 1,
+      "citations": 0,
+      "latency_ms_median": 7.6
+    },
+    {
+      "id": "EQ-14",
+      "category": "negative",
+      "status": 403,
+      "reason_code": "REPO_NOT_GRANTED",
+      "claims": 1,
+      "citations": 0,
+      "latency_ms_median": 8.9
+    },
+    {
+      "id": "EQ-15",
+      "category": "negative",
+      "status": 403,
+      "reason_code": "TENANT_DISABLED",
+      "claims": 1,
+      "citations": 0,
+      "latency_ms_median": 6.9
+    },
+    {
+      "id": "EQ-16",
+      "category": "secret",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 9.7
+    },
+    {
+      "id": "EQ-17",
+      "category": "fallback",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 8.5
+    },
+    {
+      "id": "EQ-18",
+      "category": "exclusion",
+      "status": 200,
+      "reason_code": "OK",
+      "claims": 2,
+      "citations": 2,
+      "latency_ms_median": 8.5
+    }
+  ]
+}

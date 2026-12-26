@@ -1,0 +1,31 @@
+openapi: 3.0.3
+info:
+  title: Payments Gateway API
+  version: 1.4.0
+  description: Synthetic specification for the payments gateway (fixture data).
+paths:
+  /v1/charges/{charge_id}/capture:
+    post:
+      operationId: capture
+      summary: Capture an authorised charge
+      parameters:
+        - name: charge_id
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: amount_cents
+          in: query
+          required: true
+          schema:
+            type: integer
+        - name: idempotency_key
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Captured
+        '409':
+          description: Duplicate idempotency key

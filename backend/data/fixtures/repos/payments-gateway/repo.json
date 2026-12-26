@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "repo_id": "payments-gateway",
+  "display_name": "Payments gateway (synthetic, restricted)",
+  "service_name": "payments-gateway",
+  "owner_team": "payments",
+  "sensitivity": "restricted",
+  "languages": ["python", "yaml", "markdown"],
+  "commits": [
+    {"sha": "p4e8a10", "parent": null, "author": "fixture-dev-3", "committed_at": "2026-12-15T11:00:00Z", "message": "Charge capture with 3 retries"},
+    {"sha": "p9d2f77", "parent": "p4e8a10", "author": "fixture-dev-3", "committed_at": "2026-12-20T03:55:00Z", "message": "Raise capture retries to 5"}
+  ]
+}

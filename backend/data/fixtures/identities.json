@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "note": "Demo identities for the fixture tenant. Names are invented. No password; the demo login issues a signed token.",
+  "identities": [
+    {"sub": "dev-ana", "display_name": "Ana Lopez (developer, checkout)", "tenant_id": "acme-eng", "roles": ["developer"], "repo_grants": ["orders-service"]},
+    {"sub": "sre-kofi", "display_name": "Kofi Mensah (SRE)", "tenant_id": "acme-eng", "roles": ["sre"], "repo_grants": ["orders-service", "payments-gateway"]},
+    {"sub": "api-mei", "display_name": "Mei Tan (API owner, orders)", "tenant_id": "acme-eng", "roles": ["api_owner"], "repo_grants": ["orders-service"]},
+    {"sub": "ic-rivera", "display_name": "Dana Rivera (incident commander)", "tenant_id": "acme-eng", "roles": ["incident_commander"], "repo_grants": ["orders-service", "payments-gateway"]},
+    {"sub": "sec-volkov", "display_name": "Ivan Volkov (security engineer)", "tenant_id": "acme-eng", "roles": ["security_engineer"], "repo_grants": ["orders-service", "payments-gateway"]},
+    {"sub": "mgr-tan", "display_name": "Li Tan (engineering manager)", "tenant_id": "acme-eng", "roles": ["engineering_manager"], "repo_grants": []},
+    {"sub": "admin-okoro", "display_name": "Ruth Okoro (platform admin)", "tenant_id": "acme-eng", "roles": ["platform_admin"], "repo_grants": ["orders-service", "payments-gateway"]},
+    {"sub": "ext-partner", "display_name": "Partner engineer (tenant not enabled)", "tenant_id": "partner-x", "roles": ["developer"], "repo_grants": ["orders-service"]}
+  ]
+}

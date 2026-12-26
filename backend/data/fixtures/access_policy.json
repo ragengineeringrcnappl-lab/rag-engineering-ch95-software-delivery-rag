@@ -1,0 +1,16 @@
+{
+  "synthetic": true,
+  "version": "swd-policy-2026.12.1",
+  "enabled_tenants": ["acme-eng"],
+  "roles": {
+    "developer": {"signals": ["code", "api", "doc", "ci", "telemetry"], "environments": ["staging"]},
+    "sre": {"signals": ["code", "api", "doc", "ci", "telemetry"], "environments": ["staging", "production"]},
+    "api_owner": {"signals": ["code", "api", "doc", "ci"], "environments": []},
+    "incident_commander": {"signals": ["code", "api", "doc", "ci", "telemetry"], "environments": ["staging", "production"]},
+    "security_engineer": {"signals": ["code", "ci", "doc"], "environments": []},
+    "engineering_manager": {"signals": ["doc"], "environments": []},
+    "platform_admin": {"signals": ["code", "api", "doc", "ci", "telemetry"], "environments": ["staging", "production"]}
+  },
+  "admin_roles": ["platform_admin"],
+  "audit_roles": ["security_engineer", "platform_admin"]
+}

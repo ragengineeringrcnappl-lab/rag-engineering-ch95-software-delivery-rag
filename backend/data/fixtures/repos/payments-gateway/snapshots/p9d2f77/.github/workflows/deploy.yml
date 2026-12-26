@@ -1,0 +1,10 @@
+name: payments-gateway-deploy
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy-production:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "deploy payments-gateway:${{ github.sha }} to production"

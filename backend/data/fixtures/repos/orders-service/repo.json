@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "repo_id": "orders-service",
+  "display_name": "Orders service (synthetic)",
+  "service_name": "orders-service",
+  "owner_team": "checkout",
+  "sensitivity": "internal",
+  "languages": ["python", "go", "yaml", "markdown"],
+  "commits": [
+    {"sha": "a1f3c2d", "parent": null, "author": "fixture-dev-1", "committed_at": "2026-12-18T16:20:00Z", "message": "Initial orders service with 2 second reservation budget"},
+    {"sha": "7c0e9b4", "parent": "a1f3c2d", "author": "fixture-dev-2", "committed_at": "2026-12-19T17:45:00Z", "message": "Tighten reservation budget to 200 ms, require customer_ref (v2.0.0), add staging deploy"}
+  ]
+}

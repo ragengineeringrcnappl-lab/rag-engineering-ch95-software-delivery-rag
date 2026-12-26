@@ -1,0 +1,7 @@
+[
+  {"synthetic": true, "deployment_id": "d-orders-staging-1", "repo_id": "orders-service", "service": "orders-service", "environment": "staging", "commit_sha": "a1f3c2d", "previous_commit_sha": null, "deployed_at": "2026-12-19T09:10:00Z", "ci_run_id": "gha-5101", "spec_version": "1.0.0"},
+  {"synthetic": true, "deployment_id": "d-orders-prod-1", "repo_id": "orders-service", "service": "orders-service", "environment": "production", "commit_sha": "a1f3c2d", "previous_commit_sha": null, "deployed_at": "2026-12-19T10:02:00Z", "ci_run_id": "gha-5103", "spec_version": "1.0.0"},
+  {"synthetic": true, "deployment_id": "d-orders-staging-2", "repo_id": "orders-service", "service": "orders-service", "environment": "staging", "commit_sha": "7c0e9b4", "previous_commit_sha": "a1f3c2d", "deployed_at": "2026-12-20T03:40:00Z", "ci_run_id": "gha-5140", "spec_version": "2.0.0"},
+  {"synthetic": true, "deployment_id": "d-orders-prod-2", "repo_id": "orders-service", "service": "orders-service", "environment": "production", "commit_sha": "7c0e9b4", "previous_commit_sha": "a1f3c2d", "deployed_at": "2026-12-20T04:05:00Z", "ci_run_id": "gha-5146", "spec_version": "2.0.0"},
+  {"synthetic": true, "deployment_id": "d-payments-prod-7", "repo_id": "payments-gateway", "service": "payments-gateway", "environment": "production", "commit_sha": "p9d2f77", "previous_commit_sha": "p4e8a10", "deployed_at": "2026-12-20T04:08:00Z", "ci_run_id": "gha-3312", "spec_version": "1.4.0"}
+]

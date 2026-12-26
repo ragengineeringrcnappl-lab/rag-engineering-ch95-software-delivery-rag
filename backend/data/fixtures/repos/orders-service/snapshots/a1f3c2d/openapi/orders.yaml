@@ -1,0 +1,86 @@
+openapi: 3.0.3
+info:
+  title: Orders API
+  version: 1.0.0
+  description: Synthetic specification for the orders service (fixture data, not a real API).
+paths:
+  /v1/orders:
+    post:
+      operationId: create_order
+      summary: Create an order and reserve stock
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OrderCreate'
+      responses:
+        '201':
+          description: Order created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OrderOut'
+        '422':
+          description: Validation error
+        '503':
+          description: Inventory unavailable, safe to retry
+  /v1/orders/{order_id}:
+    get:
+      operationId: get_order
+      summary: Get an order by id
+      parameters:
+        - name: order_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Order
+        '404':
+          description: Not found
+  /v1/orders/{order_id}/cancel:
+    post:
+      operationId: cancel_order
+      summary: Cancel an order and release its reservation
+      parameters:
+        - name: order_id
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Cancelled
+components:
+  schemas:
+    OrderCreate:
+      type: object
+      required: [sku, quantity]
+      properties:
+        sku:
+          type: string
+          minLength: 3
+          maxLength: 32
+        quantity:
+          type: integer
+          minimum: 1
+          maximum: 100
+        customer_ref:
+          type: string
+          description: Optional caller reference in v1.
+    OrderOut:
+      type: object
+      required: [order_id, sku, quantity, status]
+      properties:
+        order_id:
+          type: string
+        sku:
+          type: string
+        quantity:
+          type: integer
+        status:
+          type: string
+        reservation_id:
+          type: string
