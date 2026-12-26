@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "prefix": {
+      "value": "ch95swd"
+    },
+    "location": {
+      "value": "<set-me>"
+    },
+    "postgresAdminPassword": {
+      "value": "<set-me-secret>"
+    },
+    "serviceSecret": {
+      "value": "<set-me-secret>"
+    },
+    "decisionSigningKey": {
+      "value": "<set-me-secret>"
+    },
+    "identitySecret": {
+      "value": "<set-me-secret>"
+    },
+    "backendImage": {
+      "value": "chapter95-backend:latest"
+    },
+    "chatDeploymentName": {
+      "value": "gpt-4o-mini"
+    },
+    "embeddingDeploymentName": {
+      "value": "text-embedding-3-large"
+    },
+    "enableAzureEmbeddings": {
+      "value": false
+    },
+    "enableAzureChat": {
+      "value": false
+    }
+  }
+}
